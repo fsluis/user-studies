@@ -1,0 +1,9 @@
+name: Test template
+description: If you can see this, issue forms are working.
+title: "TEST: "
+body:
+  - type: textarea
+    attributes:
+      label: Question
+    validations:
+      required: true
