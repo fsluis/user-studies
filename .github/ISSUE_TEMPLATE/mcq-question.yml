@@ -1,6 +1,6 @@
 name: "Submit a multiple-choice question (MCQ)"
-description: "Submit an exam-style MCQ with answer options"
-title: "[L??][MCQ] "
+description: "Exam-style MCQ with answer options"
+title: "[MCQ] "
 labels: ["status:new", "type:mcq"]
 body:
   - type: dropdown
@@ -25,30 +25,18 @@ body:
     validations:
       required: true
 
-  - type: dropdown
-    id: difficulty
-    attributes:
-      label: Difficulty (roughly)
-      options:
-        - "Easy"
-        - "Medium"
-        - "Hard"
-    validations:
-      required: true
-
   - type: textarea
     id: stem
     attributes:
       label: Question (stem)
-      placeholder: "Example: Which statement best describes … ?"
+      placeholder: "Which statement best describes … ?"
     validations:
       required: true
 
   - type: textarea
     id: options
     attributes:
-      label: Answer options
-      description: "Use A–D. One best answer."
+      label: Answer options (A–D)
       value: |
         A)
         B)
@@ -61,7 +49,6 @@ body:
     id: correct
     attributes:
       label: Correct answer (optional)
-      description: "If you include it, we can hide it later when curating."
       options:
         - "Prefer not to say"
         - "A"

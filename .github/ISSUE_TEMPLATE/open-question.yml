@@ -1,7 +1,7 @@
-name: "Submit a multiple-choice question (MCQ)"
-description: "Submit an exam-style MCQ with answer options"
-title: "[L??][MCQ] "
-labels: ["status:new", "type:mcq"]
+name: "Submit an open question"
+description: "Seminar / reflection / discussion question"
+title: "[OPEN] "
+labels: ["status:new", "type:open"]
 body:
   - type: dropdown
     id: lesson
@@ -26,55 +26,30 @@ body:
       required: true
 
   - type: dropdown
-    id: difficulty
+    id: qtype
     attributes:
-      label: Difficulty (roughly)
+      label: Question type
       options:
-        - "Easy"
-        - "Medium"
-        - "Hard"
+        - "Seminar discussion"
+        - "Course reflection"
+        - "Thesis / project related"
+        - "Clarification"
     validations:
       required: true
 
   - type: textarea
-    id: stem
+    id: question
     attributes:
-      label: Question (stem)
-      placeholder: "Example: Which statement best describes … ?"
+      label: Question
+      description: "Write the question clearly."
+      placeholder: "Example: What is X and why does it matter in Lesson 03?"
     validations:
       required: true
 
   - type: textarea
-    id: options
+    id: context
     attributes:
-      label: Answer options
-      description: "Use A–D. One best answer."
-      value: |
-        A)
-        B)
-        C)
-        D)
-    validations:
-      required: true
-
-  - type: dropdown
-    id: correct
-    attributes:
-      label: Correct answer (optional)
-      description: "If you include it, we can hide it later when curating."
-      options:
-        - "Prefer not to say"
-        - "A"
-        - "B"
-        - "C"
-        - "D"
-    validations:
-      required: true
-
-  - type: textarea
-    id: explanation
-    attributes:
-      label: Explanation / source (optional)
-      description: "Short justification or pointer to the reading."
+      label: Context / source (optional)
+      description: "Reading, slide number, link, etc."
     validations:
       required: false
