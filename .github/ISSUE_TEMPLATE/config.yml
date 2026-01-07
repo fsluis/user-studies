@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Go to the question board"
+    url: "../../issues"
+    about: "Vote on questions and discuss in comments"
